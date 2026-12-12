@@ -47,7 +47,7 @@ const rows = files
 const over = rows.filter((r) => r.lines > MAX);
 console.log(`file size check: ${rows.length} files (GothwadTech hard max ${MAX} lines)`);
 for (const r of over) {
-  console.error(`  FAIL  ${String(r.lines).padStart(5)}  ${r.file} — over ${MAX}-line limit`);
+  console.error(`  FAIL  ${String(r.lines).padStart(5)}  ${r.file} - over ${MAX}-line limit`);
 }
 
 if (over.length > 0) {

@@ -1,6 +1,6 @@
 # Gothwad Remote Desktop (`remotedesktop.gothwadtech.com`)
 
-**Simple, fast browser-based Remote Desktop for phone and desktop — powered by Gothwad Accounts (`@gothwadtech.com`), Zero-D1 Cloudflare Pages, and WebRTC P2P.**
+**Simple, fast browser-based Remote Desktop for phone and desktop - powered by Gothwad Accounts (`@gothwadtech.com`), Zero-D1 Cloudflare Pages, and WebRTC P2P.**
 
 Modeled on Google Chrome Remote Desktop (`remotedesktop.google.com`), `GothwadTech/remotedesk` lets you connect to your **Windows 11 Main Desktop** in one tap from any mobile phone or desktop browser, with an optional secondary **Isolated Hyper-V Background VM** mode when you want a separate workspace without disturbing the physical screen.
 
@@ -38,13 +38,13 @@ Modeled on Google Chrome Remote Desktop (`remotedesktop.google.com`), `GothwadTe
 
 ## Documentation Index
 
-- [`docs/01-architecture.md`](docs/01-architecture.md) — Zero-D1 WebRTC P2P & Wi-Fi NAT architecture
-- [`docs/02-host-setup-windows11.md`](docs/02-host-setup-windows11.md) — Windows 11 host setup & safe power rules
-- [`docs/03-option-a-crd-vm.md`](docs/03-option-a-crd-vm.md) — Optional Background VM with Chrome Remote Desktop
-- [`docs/04-option-b-kasm-cloudflare.md`](docs/04-option-b-kasm-cloudflare.md) — Optional Background VM with KasmVNC & Cloudflare Tunnel
-- [`docs/05-option-c-guacamole-rdp.md`](docs/05-option-c-guacamole-rdp.md) — Optional Background VM with Tailscale & RDP
-- [`docs/06-troubleshooting-faq.md`](docs/06-troubleshooting-faq.md) — Wi-Fi reconnects, PIN lockouts, and troubleshooting
-- [`docs/07-gothwad-ecosystem-setup.md`](docs/07-gothwad-ecosystem-setup.md) — 60-second Cloudflare Pages deployment guide
+- [`docs/01-architecture.md`](docs/01-architecture.md) - Zero-D1 WebRTC P2P & Wi-Fi NAT architecture
+- [`docs/02-host-setup-windows11.md`](docs/02-host-setup-windows11.md) - Windows 11 host setup & safe power rules
+- [`docs/03-option-a-crd-vm.md`](docs/03-option-a-crd-vm.md) - Optional Background VM with Chrome Remote Desktop
+- [`docs/04-option-b-kasm-cloudflare.md`](docs/04-option-b-kasm-cloudflare.md) - Optional Background VM with KasmVNC & Cloudflare Tunnel
+- [`docs/05-option-c-guacamole-rdp.md`](docs/05-option-c-guacamole-rdp.md) - Optional Background VM with Tailscale & RDP
+- [`docs/06-troubleshooting-faq.md`](docs/06-troubleshooting-faq.md) - Wi-Fi reconnects, PIN lockouts, and troubleshooting
+- [`docs/07-gothwad-ecosystem-setup.md`](docs/07-gothwad-ecosystem-setup.md) - 60-second Cloudflare Pages deployment guide
 
 ---
 

@@ -1,4 +1,4 @@
-# 02 — Windows 11 Host Setup & Safe Power Configuration
+# 02 - Windows 11 Host Setup & Safe Power Configuration
 
 Run all setup steps on the target Windows 11 computer **only with the explicit consent of the computer's owner**.
 

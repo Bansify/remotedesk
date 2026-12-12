@@ -1,6 +1,6 @@
-# 07 — Zero-D1 Cloudflare Pages Deployment (`remotedesktop.gothwadtech.com`)
+# 07 - Zero-D1 Cloudflare Pages Deployment (`remotedesktop.gothwadtech.com`)
 
-`GothwadTech/remotedesk` deploys as a pure static **Cloudflare Pages** application — no Cloudflare D1 database, no Worker backend, and no runtime secrets required.
+`GothwadTech/remotedesk` deploys as a pure static **Cloudflare Pages** application - no Cloudflare D1 database, no Worker backend, and no runtime secrets required.
 
 ---
 

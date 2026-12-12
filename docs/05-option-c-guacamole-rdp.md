@@ -1,4 +1,4 @@
-# 05 — Optional Guest VM Setup C: Windows Guest RDP + Apache Guacamole / Tailscale
+# 05 - Optional Guest VM Setup C: Windows Guest RDP + Apache Guacamole / Tailscale
 
 If your optional Hyper-V Background VM runs **Windows 11 Pro Guest** rather than Linux, you can stream it in any browser using Windows RDP paired with Apache Guacamole or Tailscale.
 

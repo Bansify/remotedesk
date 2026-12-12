@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Gothwad Remote Desktop (remotedesktop.gothwadtech.com) — Zero-D1 Cloudflare Pages Portal with Gothwad Accounts SSO & WebRTC P2P",
+  "description": "Gothwad Remote Desktop (remotedesktop.gothwadtech.com) - Zero-D1 Cloudflare Pages Portal with Gothwad Accounts SSO & WebRTC P2P",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",

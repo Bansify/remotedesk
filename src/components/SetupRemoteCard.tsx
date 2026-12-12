@@ -78,7 +78,7 @@ export function SetupRemoteCard({ currentUsername, onFinished }: SetupRemoteCard
                 Turn on remote access on this computer
               </h3>
               <p className="mt-0.5 text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
-                Download and open <strong>GothwadRemoteHostSetup.exe</strong> on Windows 11 — just
+                Download and open <strong>GothwadRemoteHostSetup.exe</strong> on Windows 11 - just
                 like Chrome Remote Desktop.
               </p>
             </div>

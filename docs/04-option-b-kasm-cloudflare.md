@@ -1,4 +1,4 @@
-# 04 — Optional Guest VM Setup B: KasmVNC Webtop + Cloudflare Tunnel
+# 04 - Optional Guest VM Setup B: KasmVNC Webtop + Cloudflare Tunnel
 
 If you want your optional Hyper-V Background VM (`RemoteWorkVM`) to expose an embeddable HTTPS desktop stream URL (`streamUrl` inside `agent-config.json`), you can run **LinuxServer Webtop (KasmVNC)** behind a **Cloudflare Zero Trust Tunnel**.
 

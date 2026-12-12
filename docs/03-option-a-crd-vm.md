@@ -1,4 +1,4 @@
-# 03 — Optional Guest VM Setup A: Chrome Remote Desktop Inside Ubuntu VM
+# 03 - Optional Guest VM Setup A: Chrome Remote Desktop Inside Ubuntu VM
 
 If you provisioned the optional Hyper-V Background VM (`RemoteWorkVM`), one lightweight way to stream the guest Linux desktop with audio and adaptive WebRTC quality is installing headless Chrome Remote Desktop inside the Ubuntu 24.04 VM.
 

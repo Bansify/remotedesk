@@ -1,4 +1,4 @@
-# 06 — Troubleshooting & Frequently Asked Questions
+# 06 - Troubleshooting & Frequently Asked Questions
 
 Common diagnostics for **Gothwad Remote Desktop (`remotedesktop.gothwadtech.com`)**.
 
